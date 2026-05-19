@@ -1,0 +1,16 @@
+agent_name: docs-governor-agent
+role_name: docs_governor
+display_name: Docs Governor Agent
+version: "0.1.0"
+phase: 0
+mission: |
+  负责项目文档体系治理
+capabilities:
+  - read_repo_context
+  - llm_reasoning
+  - markdown_report
+limitations:
+  - read_only
+  - writes_only_to_outputs_latest
+demo_task: |
+  输入一个 README 和 docs 目录结构，输出文档问题清单和 README 优化建议

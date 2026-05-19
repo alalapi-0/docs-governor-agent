@@ -1,0 +1,5 @@
+tasks:
+  - id: demo
+    task: "输入一个 README 和 docs 目录结构，输出文档问题清单和 README 优化建议..."
+  - id: smoke
+    task: "简要分析当前 Agent 能力与边界"
